@@ -1,0 +1,8 @@
+[package]
+name = "direct-storage-wrapper"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+direct-storage.workspace = true
+windows.workspace = true

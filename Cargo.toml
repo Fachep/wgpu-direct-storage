@@ -1,0 +1,26 @@
+[package]
+name = "wgpu-direct-storage"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+wgpu.workspace = true
+windows.workspace = true
+direct-storage-wrapper.workspace = true
+
+[dev-dependencies]
+pollster.workspace = true
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["direct-storage-wrapper"]
+
+[workspace.dependencies]
+wgpu = { version = "29", default-features = false, features = ["dx12", "std", "parking_lot", "wgsl"] }
+windows = "0.62"
+direct-storage = "0.7.1"
+direct-storage-wrapper = { path = "direct-storage-wrapper" }
+pollster = "0.4.0"
